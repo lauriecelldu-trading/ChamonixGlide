@@ -34,6 +34,7 @@ Chamonix Glide is a skiing remix of **Snowbody**, a snowboarding game that was m
 | `art-tools` | Scripts that made the characters, the ice positions, the recoloured outfit and the cover |
 | `data` | The finished characters and positions |
 | `skills/flow-game-builder` | A Claude skill for building movement games, written from what this project taught us |
+| `skills/game-look-and-feel` | A Claude skill for how a game looks, sounds, moves and guides the player |
 | `docs/what-i-learned.md` | Lessons from the project |
 
 ### The original game is not included
@@ -42,17 +43,22 @@ This project holds only the work added for Chamonix Glide. Snowbody's own code, 
 
 If you have your own copy of the original, put it in a folder called `original`, make a folder called `dist` containing the game's files, and run `python3 src/build.py` from the top folder. The patches expect the exact version they were written for. The art tools also need some working files that are not included.
 
-## Using the skill
+## Using the skills
 
-Upload `skills/flow-game-builder/SKILL.md` to Claude as a skill, then ask for a movement game such as surfing, skating or skiing.
+Upload either `SKILL.md` file to Claude as a skill. Use both together for the best result:
+
+- **`flow-game-builder`** covers how the game moves: physics, controls, body tracking and world building.
+- **`game-look-and-feel`** covers colour, light, animation, camera, sound, music, tips and covers. It includes a small tested starter kit.
+
+Then ask for a movement game such as surfing, skating or skiing.
 
 ## Copy it and make it yours
 
-Please do. Copy the code, the characters and the skill, change them, and build your own game on top. The work added for Chamonix Glide is shared under the [MIT licence](LICENSE), so all we ask is that you keep the licence note.
+Please do. Copy the code, the characters and the skills, change them, and build your own game on top. The work added for Chamonix Glide is shared under the [MIT licence](LICENSE), so all we ask is that you keep the licence note.
 
 The licence covers our work only. It does not cover Snowbody or the other tools below, and the pictures in `images` show Snowbody's artwork too.
 
-Easiest way to start: give Claude the skill, then say what you want to build. For example: "Make me an endless surfing game. I steer by leaning."
+Easiest way to start: give Claude the skills, then say what you want to build. For example: "Make me an endless surfing game. I steer by leaning."
 
 ## Credits
 
